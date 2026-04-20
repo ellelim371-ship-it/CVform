@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evelyn - Professional Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #0f172a;
+            overflow-x: hidden;
+        }
+
+        /* Motion Background Canvas */
+        #bg-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #d4af37, #f1c40f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            transform: translateY(-5px);
+        }
+
+        .hero-section {
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Simple animation for text */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-fade-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="text-slate-200">
+
+    <!-- Motion Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-card px-6 py-4 flex justify-between items-center">
+        <div class="text-xl font-bold gradient-text tracking-tighter">EVELYN</div>
+        <div class="hidden md:flex space-x-8 text-xs font-semibold uppercase tracking-widest">
+            <a href="#about" class="hover:text-yellow-500 transition">About</a>
+            <a href="#experience" class="hover:text-yellow-500 transition">Experience</a>
+            <a href="#skills" class="hover:text-yellow-500 transition">Skills</a>
+            <a href="#contact" class="hover:text-yellow-500 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center pt-20 px-6 hero-section">
+        <div class="text-center max-w-4xl z-10">
+            <h2 class="text-yellow-500 font-semibold tracking-widest mb-4 animate-fade-up" style="animation-delay: 0.1s;">ACCOUNT EXECUTIVE & SOCIAL MEDIA MANAGER</h2>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 animate-fade-up" style="animation-delay: 0.3s;">Building Brands with <span class="gradient-text">Strategy & Tech</span></h1>
+            <p class="text-slate-400 text-lg md:text-xl mb-10 leading-relaxed animate-fade-up" style="animation-delay: 0.5s;">
+                iGaming နှင့် Digital Industry တွင် ၄ နှစ်ကျော် အတွေ့အကြုံရှိသော Professional တစ်ဦးဖြစ်ပါသည်။ 
+                နည်းပညာကို အသုံးချ၍ Team နှင့် Management ကြား လုပ်ငန်းစဉ်များကို အကောင်းဆုံး ပေါင်းစပ်ညှိနှိုင်းပေးသူပါ။
+            </p>
+            <div class="flex justify-center space-x-4 animate-fade-up" style="animation-delay: 0.7s;">
+                <a href="#experience" class="bg-yellow-600 text-white px-8 py-3 rounded-full font-bold hover:bg-yellow-500 transition shadow-lg shadow-yellow-900/20">View My Work</a>
+                <a href="#contact" class="glass-card px-8 py-3 rounded-full font-bold hover:bg-white/10 transition">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="about" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+            <div class="glass-card p-8 rounded-2xl">
+                <i class="fas fa-bullseye text-3xl text-yellow-500 mb-6"></i>
+                <h3 class="text-xl font-bold mb-4">Strategic Execution</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Management Guidelines များကို Creative Team နားလည်အောင် Task ခွဲဝေပြီး ရလဒ်ထွက်အောင် Follow-up လုပ်နိုင်ခြင်း။</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl">
+                <i class="fas fa-code text-3xl text-yellow-500 mb-6"></i>
+                <h3 class="text-xl font-bold mb-4">Marketing Automation</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Python (Replit) နှင့် Google Sheets တို့ကို အသုံးချ၍ Marketing Data များကို အလိုအလျောက် Track လုပ်နိုင်ခြင်း။</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl">
+                <i class="fas fa-shield-alt text-3xl text-yellow-500 mb-6"></i>
+                <h3 class="text-xl font-bold mb-4">Policy Compliance</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">iGaming နှင့် Regulated Industry များ၏ Platform Rules & Policies များကို ကျွမ်းကျင်စွာ ထိန်းချုပ်နိုင်ခြင်း။</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 px-6 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Tools & Mastery</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="p-8 glass-card rounded-xl text-center">
+                    <i class="fab fa-facebook text-4xl mb-4 text-blue-500"></i>
+                    <p class="font-bold">Meta Business</p>
+                </div>
+                <div class="p-8 glass-card rounded-xl text-center">
+                    <i class="fas fa-tasks text-4xl mb-4 text-green-500"></i>
+                    <p class="font-bold">Trello</p>
+                </div>
+                <div class="p-8 glass-card rounded-xl text-center">
+                    <i class="fab fa-google text-4xl mb-4 text-red-400"></i>
+                    <p class="font-bold">Google Workspace</p>
+                </div>
+                <div class="p-8 glass-card rounded-xl text-center">
+                    <i class="fas fa-robot text-4xl mb-4 text-purple-400"></i>
+                    <p class="font-bold">ChatGPT & AI</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects / Showcase -->
+    <section id="experience" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 flex justify-between items-center">
+                Experience Showcase
+                <span class="text-sm font-normal text-slate-500">2022 - Present</span>
+            </h2>
+            <div class="space-y-8">
+                <div class="glass-card p-8 rounded-3xl flex flex-col md:flex-row gap-10">
+                    <div class="md:w-1/3 overflow-hidden rounded-xl">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Marketing Data" class="hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="md:w-2/3">
+                        <h3 class="text-2xl font-bold mb-4 text-yellow-500">Account Management at Pay69</h3>
+                        <p class="text-slate-400 mb-6 italic">Social Media Manager (iGaming Sector)</p>
+                        <ul class="space-y-4 text-slate-300">
+                            <li class="flex items-start"><i class="fas fa-check-circle text-yellow-500 mt-1 mr-3"></i> Telegram, FB, TikTok များအတွက် Strategy ပေါင်းစုံဖြင့် Campaign ပေါင်းများစွာကို အောင်မြင်စွာ စီမံခန့်ခွဲခဲ့ခြင်း။</li>
+                            <li class="flex items-start"><i class="fas fa-check-circle text-yellow-500 mt-1 mr-3"></i> Creative Team နှင့် ညှိနှိုင်း၍ Design နှင့် Content အရည်အသွေးကို Guideline အတိုင်း ထိန်းချုပ်နိုင်ခြင်း။</li>
+                            <li class="flex items-start"><i class="fas fa-check-circle text-yellow-500 mt-1 mr-3"></i> Python Automation သုံး၍ Real-time Tracking ပြုလုပ်ခြင်း။</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 border-t border-slate-800/50">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-8">Ready to Collaborate?</h2>
+            <p class="text-slate-400 mb-12 text-lg">In-house AE (WFH) တစ်ယောက်အနေနဲ့ သင့်လုပ်ငန်းကို အဆင့်မြှင့်တင်ပေးဖို့ အဆင်သင့်ပါပဲ။</p>
+            <div class="grid md:grid-cols-2 gap-8 text-left">
+                <div class="glass-card p-8 rounded-2xl flex items-center">
+                    <div class="w-12 h-12 bg-yellow-500/10 rounded-full flex items-center justify-center mr-6">
+                        <i class="fas fa-envelope text-yellow-500 text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 uppercase tracking-widest">Email Me</p>
+                        <p class="font-bold text-lg">Ellelim371@gmail.com</p>
+                    </div>
+                </div>
+                <div class="glass-card p-8 rounded-2xl flex items-center">
+                    <div class="w-12 h-12 bg-yellow-500/10 rounded-full flex items-center justify-center mr-6">
+                        <i class="fas fa-phone text-yellow-500 text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 uppercase tracking-widest">Call Me</p>
+                        <p class="font-bold text-lg">09794267115</p>
+                    </div>
+                </div>
+            </div>
+            <p class="mt-20 text-slate-600 text-sm uppercase tracking-widest">© 2024 Evelyn • Digital Marketer Portfolio</p>
+        </div>
+    </section>
+
+    <script>
+        // Particle Network Animation
+        const canvas = document.getElementById('bg-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function init() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            particles = [];
+            const particleCount = Math.floor(window.innerWidth / 10);
+            
+            for (let i = 0; i < particleCount; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    size: Math.random() * 1.5 + 0.5,
+                    speedX: (Math.random() - 0.5) * 0.5,
+                    speedY: (Math.random() - 0.5) * 0.5
+                });
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            for (let i = 0; i < particles.length; i++) {
+                let p = particles[i];
+                p.x += p.speedX;
+                p.y += p.speedY;
+
+                if (p.x < 0 || p.x > canvas.width) p.speedX *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.speedY *= -1;
+
+                ctx.fillStyle = 'rgba(212, 175, 55, 0.3)';
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fill();
+
+                // Draw lines
+                for (let j = i + 1; j < particles.length; j++) {
+                    let p2 = particles[j];
+                    let dx = p.x - p2.x;
+                    let dy = p.y - p2.y;
+                    let dist = Math.sqrt(dx * dx + dy * dy);
+
+                    if (dist < 100) {
+                        ctx.strokeStyle = `rgba(212, 175, 55, ${0.15 - dist/1000})`;
+                        ctx.lineWidth = 0.5;
+                        ctx.beginPath();
+                        ctx.moveTo(p.x, p.y);
+                        ctx.lineTo(p2.x, p2.y);
+                        ctx.stroke();
+                    }
+                }
+            }
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', init);
+        init();
+        animate();
+    </script>
+</body>
+</html>
